@@ -1,0 +1,60 @@
+{
+    "users": {
+        "1": {
+            "name": "Alex",
+            "email": "alex@gmail.com"
+        },
+        "2": {
+            "name": "Sarah",
+            "email": "sarah@gmail.com"
+        }
+    },
+    "projects": {
+        "1": {
+            "project_id": "1",
+            "title": "DevTrack Advanced CLI",
+            "description": "A complete Python project management application",
+            "user_id": "1",
+            "tasks": [
+                "1",
+                "2",
+                "3"
+            ]
+        },
+        "2": {
+            "project_id": "2",
+            "title": "Website Development",
+            "description": "Building a team website",
+            "user_id": "2",
+            "tasks": []
+        }
+    },
+    "tasks": {
+        "1": {
+            "task_id": "1",
+            "title": "Build User Management",
+            "description": "Implement user registration and listing",
+            "project_id": "1",
+            "completed": true,
+            "contributors": [
+                "2"
+            ]
+        },
+        "2": {
+            "task_id": "2",
+            "title": "Advanced Project Management",
+            "description": "Implement project management features and relationships",
+            "project_id": "1",
+            "completed": false,
+            "contributors": []
+        },
+        "3": {
+            "task_id": "3",
+            "title": "Build CLI Interface",
+            "description": "Implement command line commands",
+            "project_id": "1",
+            "completed": false,
+            "contributors": []
+        }
+    }
+}
